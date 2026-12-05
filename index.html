@@ -114,6 +114,7 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
       rel="preload"
       as="image"
       href="images/fundo-guindaste.jpg"
+      media="(min-width: 640px)"
       fetchpriority="high"
     />
 
@@ -123,8 +124,8 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
       href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&amp;display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="/site.css?v=mobile-5" />
-    <script defer="" src="/site.js?v=mobile-5"></script>
+    <link rel="stylesheet" href="/site.css?v=mobile-6" />
+    <script defer="" src="/site.js?v=mobile-6"></script>
   </head>
   <body class="bg-gray-100 text-gray-900">
     <main>
@@ -132,12 +133,14 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
         id="inicio"
         class="relative text-white flex flex-col shadow-lg h-[85vh] min-h-[600px] max-h-[850px] overflow-hidden"
       >
-        <img
-          src="images/fundo-guindaste.jpg"
-          alt=""
-          fetchpriority="high"
-          class="absolute top-0 left-0 w-full h-full object-cover z-0 transform -scale-x-100"
-        />
+        <picture class="hero-photo">
+          <source media="(min-width: 640px)" srcset="images/fundo-guindaste.jpg" />
+          <img
+            alt=""
+            fetchpriority="high"
+            class="absolute top-0 left-0 w-full h-full object-cover z-0 transform -scale-x-100"
+          />
+        </picture>
         <div
           class="absolute top-0 left-0 w-full h-full bg-gradient-to-r from-black/90 via-black/70 to-black/40 z-10"
         ></div>
@@ -1421,7 +1424,8 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
                 <path
                   d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.06 21.94L7.32 20.59C8.77 21.33 10.37 21.8 12.04 21.8C17.5 21.8 21.95 17.35 21.95 11.91C21.95 6.45 17.5 2 12.04 2M12.04 20.13C10.59 20.13 9.17 19.74 7.96 19L7.61 18.78L4.4 19.65L5.3 16.51L5.06 16.14C4.22 14.86 3.8 13.41 3.8 11.91C3.8 7.39 7.47 3.72 12.04 3.72C16.61 3.72 20.28 7.39 20.28 11.91C20.28 16.43 16.61 20.13 12.04 20.13M17.48 14.48C17.21 14.35 16.03 13.78 15.79 13.69C15.55 13.6 15.38 13.56 15.21 13.8C15.04 14.04 14.5 14.6 14.33 14.77C14.16 14.94 13.99 14.96 13.72 14.83C13.45 14.7 12.6 14.43 11.61 13.54C10.82 12.84 10.29 12.03 10.14 11.79C9.99 11.55 10.09 11.43 10.21 11.31C10.32 11.2 10.45 11.03 10.6 10.88C10.75 10.73 10.8 10.61 10.9 10.44C11 10.27 10.95 10.12 10.88 10.04C10.81 9.96 10.27 8.61 10.04 8.04C9.81 7.47 9.58 7.53 9.4 7.53C9.23 7.53 9.06 7.51 8.89 7.51C8.72 7.51 8.45 7.59 8.22 7.83C7.99 8.07 7.36 8.65 7.36 9.77C7.36 10.89 8.25 11.98 8.38 12.15C8.51 12.32 10.25 14.9 12.78 16.01C15.31 17.12 15.31 16.76 15.68 16.72C16.05 16.68 17.07 16.07 17.29 15.46C17.51 14.85 17.51 14.61 17.48 14.48Z"
                 ></path></svg
-              ><span>Solicitar Orçamento</span></a
+              ><span class="quote-label-desktop">Solicitar Orçamento</span>
+              <span class="mobile-copy">Pedir orçamento no WhatsApp</span></a
             >
           </div>
         </div>

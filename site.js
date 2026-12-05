@@ -88,13 +88,21 @@ viewer.addEventListener("keydown", (event) => {
 });
 document.querySelector("#ano").textContent = new Date().getFullYear();
 
-// O atalho flutuante aparece depois que o orçamento da capa sai da tela.
 const heroQuote = document.querySelector(".hero-actions a");
 if ("IntersectionObserver" in window) {
-  const quoteObserver = new IntersectionObserver(([entry]) => {
-    document.body.classList.toggle("hero-cta-visible", entry.isIntersecting);
-  });
+  const visibleQuoteButtons = new Set();
+  const quoteObserver = new IntersectionObserver((entries) => {
+    for (const entry of entries) {
+      if (entry.intersectionRatio >= 0.8) {
+        visibleQuoteButtons.add(entry.target);
+      } else {
+        visibleQuoteButtons.delete(entry.target);
+      }
+    }
+    document.body.classList.toggle("quote-cta-visible", visibleQuoteButtons.size > 0);
+  }, { threshold: 0.8 });
   quoteObserver.observe(heroQuote);
+  quoteObserver.observe(document.querySelector("#contato a"));
 }
 
 const mobileLayout = window.matchMedia("(max-width: 639px)");

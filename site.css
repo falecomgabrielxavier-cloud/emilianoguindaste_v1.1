@@ -1345,42 +1345,34 @@ body {
 @media (max-width: 639px) {
   #inicio {
     --cover-inset: 1.25rem;
-    --cover-height: clamp(9.25rem, 45vw, 15rem);
     height: auto;
     min-height: 0;
     max-height: none;
+    overflow: visible;
     color: #111827;
     background: #fff;
     box-shadow: none;
     border-bottom: 1px solid #e5e7eb;
   }
-  #inicio > img {
-    inset: var(--cover-inset) auto auto var(--cover-inset);
-    width: calc(100% - 2 * var(--cover-inset));
-    height: var(--cover-height);
-    object-position: center 51%;
-    transform: none;
-    border-radius: 12px;
-  }
   #inicio nav {
     position: relative;
     z-index: 1;
-    width: auto;
-    min-height: var(--cover-height);
-    margin: var(--cover-inset) var(--cover-inset) 0;
-    padding: .625rem .75rem;
-    color: #fff;
-    background: linear-gradient(to bottom, rgb(0 0 0 / 85%), rgb(0 0 0 / 50%) 32%, transparent 70%);
-    border-radius: 12px;
+    padding: .375rem var(--cover-inset);
+    border-bottom: 1px solid #e5e7eb;
   }
   #inicio nav .container { padding-inline: 0; }
-  #inicio nav a[href="#inicio"] { font-size: 1.0625rem; }
+  #inicio nav a[href="#inicio"] { font-size: 1.0625rem; color: #111827; }
   #mobile-menu-button { min-width: 44px; min-height: 44px; }
+  #mobile-menu-button:hover, #mobile-menu-button:focus { background: #f3f4f6; }
   #mobile-menu {
     position: absolute;
-    inset: 3.5rem 0 auto;
+    inset: calc(100% + .375rem) var(--cover-inset) auto;
+    width: auto;
+    color: #fff;
+    box-shadow: 0 8px 24px rgb(17 24 39 / 20%);
     margin-top: 0;
   }
+  .hero-photo,
   #inicio > div.absolute,
   .hero-copy > .w-16,
   .hero-summary-full,
@@ -1388,7 +1380,7 @@ body {
   #servicos h2 + p + h3,
   .service-list-fade,
   .service-list-hint,
-  .hero-cta-visible .whatsapp-pulse { display: none; }
+  .quote-cta-visible .whatsapp-pulse { display: none; }
   .hero-summary-mobile { display: inline; }
   .hero-copy { padding: 1.125rem var(--cover-inset) 1.5rem; }
   .hero-copy h1 {
@@ -1543,6 +1535,41 @@ body {
     font-size: .9375rem;
     font-weight: 700;
   }
+
+  #faq, #contato { padding-block: 1.75rem; }
+  #faq > .container, #contato > .container { padding-inline: 1.25rem; }
+  #faq h2, #contato h2 {
+    margin-bottom: .875rem;
+    text-align: left;
+    font-size: 1.5rem;
+    line-height: 1.25;
+  }
+  #faq h2 + p, #contato h2 + p { display: none; }
+  #faq .space-y-4 > div { box-shadow: none; }
+  #faq .space-y-4 > div + div { margin-top: .5rem; }
+  #faq button {
+    gap: .75rem;
+    min-height: 44px;
+    padding: .75rem 1rem;
+    font-size: .9375rem;
+    line-height: 1.4;
+  }
+  #faq button svg { flex-shrink: 0; }
+  #faq [role="region"] {
+    padding: 0 1rem 1rem;
+    text-align: left;
+    font-size: .9375rem;
+  }
+  #contato .mt-10 { margin-top: 0; }
+  #contato a {
+    max-width: none;
+    padding-inline: .75rem;
+    background: #eab308;
+    color: #111827;
+    box-shadow: none;
+  }
+  #contato a:hover { background: #ca8a04; }
+  #contato a svg { flex-shrink: 0; }
 
   footer > .container {
     padding: 1.5rem 1.25rem calc(2rem + env(safe-area-inset-bottom));
