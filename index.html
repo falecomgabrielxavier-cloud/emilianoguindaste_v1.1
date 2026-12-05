@@ -114,7 +114,6 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
       rel="preload"
       as="image"
       href="images/fundo-guindaste.jpg"
-      media="(min-width: 640px)"
       fetchpriority="high"
     />
 
@@ -124,8 +123,8 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
       href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&amp;display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="/site.css?v=mobile-7" />
-    <script defer="" src="/site.js?v=mobile-6"></script>
+    <link rel="stylesheet" href="/site.css?v=mobile-original" />
+    <script defer="" src="/site.js?v=mobile-original"></script>
   </head>
   <body class="bg-gray-100 text-gray-900">
     <main>
@@ -133,14 +132,12 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
         id="inicio"
         class="relative text-white flex flex-col shadow-lg h-[85vh] min-h-[600px] max-h-[850px] overflow-hidden"
       >
-        <picture class="hero-photo">
-          <source media="(min-width: 640px)" srcset="images/fundo-guindaste.jpg" />
-          <img
-            alt=""
-            fetchpriority="high"
-            class="absolute top-0 left-0 w-full h-full object-cover z-0 transform -scale-x-100"
-          />
-        </picture>
+        <img
+          src="images/fundo-guindaste.jpg"
+          alt=""
+          fetchpriority="high"
+          class="absolute top-0 left-0 w-full h-full object-cover z-0 transform -scale-x-100"
+        />
         <div
           class="absolute top-0 left-0 w-full h-full bg-gradient-to-r from-black/90 via-black/70 to-black/40 z-10"
         ></div>
@@ -209,7 +206,7 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
                 ><a
                   href="#diferenciais"
                   class="block py-3 px-4 hover:bg-gray-800 rounded cursor-pointer"
-                  ><span class="quote-label-desktop">Diferenciais</span><span class="mobile-copy">Como pedir orçamento</span></a
+                  >Diferenciais</a
                 ><a
                   href="#galeria"
                   class="block py-3 px-4 hover:bg-gray-800 rounded cursor-pointer"
@@ -227,7 +224,7 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
             </div>
           </nav>
           <div
-            class="hero-copy container mx-auto px-6 max-w-7xl text-left flex-grow flex flex-col items-start justify-center"
+            class="container mx-auto px-6 max-w-7xl text-left flex-grow flex flex-col items-start justify-center"
           >
             <div class="w-16 h-1 bg-yellow-500 mb-4 rounded"></div>
             <h1
@@ -239,13 +236,12 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
             <p
               class="mt-4 md:mt-6 text-lg md:text-xl max-w-xl text-gray-200 drop-shadow"
             >
-              <span class="hero-summary-mobile">25 toneladas · Com operador</span>
-              <span class="hero-summary-full">Locação de guindaste de 25 toneladas para içamento de cargas,
+              Locação de guindaste de 25 toneladas para içamento de cargas,
               montagens industriais e construção civil, com operador
-              qualificado.</span>
+              qualificado.
             </p>
             <div
-              class="hero-actions mt-8 md:mt-10 flex flex-col sm:flex-row gap-4 items-start"
+              class="mt-8 md:mt-10 flex flex-col sm:flex-row gap-4 items-start"
             >
               <a
                 href="https://api.whatsapp.com/send?phone=5582988686723&amp;text=Ol%C3%A1%2C%20vi%20o%20an%C3%BAncio%20do%20guindaste%20e%20gostaria%20de%20um%20or%C3%A7amento."
@@ -261,8 +257,7 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
                   <path
                     d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.06 21.94L7.32 20.59C8.77 21.33 10.37 21.8 12.04 21.8C17.5 21.8 21.95 17.35 21.95 11.91C21.95 6.45 17.5 2 12.04 2M12.04 20.13C10.59 20.13 9.17 19.74 7.96 19L7.61 18.78L4.4 19.65L5.3 16.51L5.06 16.14C4.22 14.86 3.8 13.41 3.8 11.91C3.8 7.39 7.47 3.72 12.04 3.72C16.61 3.72 20.28 7.39 20.28 11.91C20.28 16.43 16.61 20.13 12.04 20.13M17.48 14.48C17.21 14.35 16.03 13.78 15.79 13.69C15.55 13.6 15.38 13.56 15.21 13.8C15.04 14.04 14.5 14.6 14.33 14.77C14.16 14.94 13.99 14.96 13.72 14.83C13.45 14.7 12.6 14.43 11.61 13.54C10.82 12.84 10.29 12.03 10.14 11.79C9.99 11.55 10.09 11.43 10.21 11.31C10.32 11.2 10.45 11.03 10.6 10.88C10.75 10.73 10.8 10.61 10.9 10.44C11 10.27 10.95 10.12 10.88 10.04C10.81 9.96 10.27 8.61 10.04 8.04C9.81 7.47 9.58 7.53 9.4 7.53C9.23 7.53 9.06 7.51 8.89 7.51C8.72 7.51 8.45 7.59 8.22 7.83C7.99 8.07 7.36 8.65 7.36 9.77C7.36 10.89 8.25 11.98 8.38 12.15C8.51 12.32 10.25 14.9 12.78 16.01C15.31 17.12 15.31 16.76 15.68 16.72C16.05 16.68 17.07 16.07 17.29 15.46C17.51 14.85 17.51 14.61 17.48 14.48Z"
                   ></path></svg
-                ><span class="quote-label-desktop">Orçamento Rápido</span>
-                  <span class="mobile-copy">Pedir orçamento no WhatsApp</span></a
+                ><span>Orçamento Rápido</span></a
               ><a
                 href="#servicos"
                 class="inline-flex items-center justify-center px-6 py-3 md:px-8 md:py-4 border-2 border-yellow-500 text-white text-base md:text-lg font-bold rounded-lg shadow-xl transition-all duration-300 hover:bg-yellow-500 hover:text-gray-900"
@@ -294,7 +289,7 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
           </h3>
           <div class="relative">
             <div
-              class="service-list flex overflow-x-auto md:overflow-visible snap-x snap-mandatory gap-6 md:grid md:grid-cols-2 lg:grid-cols-4 md:gap-8 mb-4 pb-4 scrollbar-hide"
+              class="flex overflow-x-auto md:overflow-visible snap-x snap-mandatory gap-6 md:grid md:grid-cols-2 lg:grid-cols-4 md:gap-8 mb-4 pb-4 scrollbar-hide"
             >
               <div class="flex-none snap-start w-4/5 sm:w-2/3 md:w-auto">
                 <div
@@ -449,10 +444,10 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
               </div>
             </div>
             <div
-              class="service-list-fade absolute top-0 right-0 bottom-0 w-16 bg-gradient-to-l from-gray-50 to-transparent md:hidden pointer-events-none"
+              class="absolute top-0 right-0 bottom-0 w-16 bg-gradient-to-l from-gray-50 to-transparent md:hidden pointer-events-none"
             ></div>
           </div>
-          <div class="service-list-hint md:hidden text-center text-gray-500 mb-12">
+          <div class="md:hidden text-center text-gray-500 mb-12">
             <svg
               class="h-8 w-8 mx-auto opacity-75"
               xmlns="http://www.w3.org/2000/svg"
@@ -472,11 +467,11 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
             </svg>
           </div>
           <h3
-            class="specs-heading text-2xl md:text-3xl font-bold text-gray-800 text-center mb-10"
+            class="text-2xl md:text-3xl font-bold text-gray-800 text-center mb-10"
           >
             Especificações do Equipamento
           </h3>
-          <div class="equipment-specs relative">
+          <div class="relative">
             <div
               class="flex overflow-x-auto md:overflow-visible snap-x snap-mandatory gap-6 md:grid md:grid-cols-2 lg:grid-cols-4 md:gap-8 pb-4 scrollbar-hide"
             >
@@ -615,7 +610,7 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
               class="absolute top-0 right-0 bottom-0 w-16 bg-gradient-to-l from-gray-50 to-transparent md:hidden pointer-events-none"
             ></div>
           </div>
-          <div class="specs-hint md:hidden text-center text-gray-500 mt-4">
+          <div class="md:hidden text-center text-gray-500 mt-4">
             <svg
               class="h-8 w-8 mx-auto opacity-75"
               xmlns="http://www.w3.org/2000/svg"
@@ -638,10 +633,6 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
       </section>
       <section id="diferenciais" class="bg-gray-900 py-12 md:py-16">
         <div class="container mx-auto px-6 max-w-7xl">
-          <div class="quote-guide mobile-copy">
-            <h2>Para agilizar o orçamento</h2>
-            <p>Informe a cidade ou o endereço do serviço, a data desejada e, se souber, o peso da carga.</p>
-          </div>
           <div class="relative">
             <div
               class="flex overflow-x-auto md:overflow-visible snap-x snap-mandatory gap-6 md:grid md:grid-cols-4 md:gap-8 pb-4 scrollbar-hide"
@@ -792,7 +783,6 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
           </p>
           <div class="relative">
             <div
-              id="gallery-grid"
               class="flex overflow-x-auto snap-x snap-mandatory gap-6 pb-4 scrollbar-hide sm:grid sm:grid-cols-2 lg:grid-cols-4 sm:gap-8"
             >
               <div class="flex-none snap-start w-4/5 sm:w-auto">
@@ -1207,9 +1197,7 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
               class="absolute top-0 right-0 bottom-0 w-16 bg-gradient-to-l from-white to-transparent sm:hidden pointer-events-none"
             ></div>
           </div>
-          <button class="gallery-toggle" type="button" aria-expanded="false" aria-controls="gallery-grid" hidden>
-            Ver todas as fotos
-          </button>
+          <p class="sm:hidden text-center text-gray-700 mt-4">Deslize para ver mais fotos. Toque para ampliar.</p>
         </div>
       </section>
       <section id="faq" class="bg-gray-900 py-16 md:py-24">
@@ -1424,8 +1412,7 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
                 <path
                   d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.06 21.94L7.32 20.59C8.77 21.33 10.37 21.8 12.04 21.8C17.5 21.8 21.95 17.35 21.95 11.91C21.95 6.45 17.5 2 12.04 2M12.04 20.13C10.59 20.13 9.17 19.74 7.96 19L7.61 18.78L4.4 19.65L5.3 16.51L5.06 16.14C4.22 14.86 3.8 13.41 3.8 11.91C3.8 7.39 7.47 3.72 12.04 3.72C16.61 3.72 20.28 7.39 20.28 11.91C20.28 16.43 16.61 20.13 12.04 20.13M17.48 14.48C17.21 14.35 16.03 13.78 15.79 13.69C15.55 13.6 15.38 13.56 15.21 13.8C15.04 14.04 14.5 14.6 14.33 14.77C14.16 14.94 13.99 14.96 13.72 14.83C13.45 14.7 12.6 14.43 11.61 13.54C10.82 12.84 10.29 12.03 10.14 11.79C9.99 11.55 10.09 11.43 10.21 11.31C10.32 11.2 10.45 11.03 10.6 10.88C10.75 10.73 10.8 10.61 10.9 10.44C11 10.27 10.95 10.12 10.88 10.04C10.81 9.96 10.27 8.61 10.04 8.04C9.81 7.47 9.58 7.53 9.4 7.53C9.23 7.53 9.06 7.51 8.89 7.51C8.72 7.51 8.45 7.59 8.22 7.83C7.99 8.07 7.36 8.65 7.36 9.77C7.36 10.89 8.25 11.98 8.38 12.15C8.51 12.32 10.25 14.9 12.78 16.01C15.31 17.12 15.31 16.76 15.68 16.72C16.05 16.68 17.07 16.07 17.29 15.46C17.51 14.85 17.51 14.61 17.48 14.48Z"
                 ></path></svg
-              ><span class="quote-label-desktop">Solicitar Orçamento</span>
-              <span class="mobile-copy">Pedir orçamento no WhatsApp</span></a
+              ><span>Solicitar Orçamento</span></a
             >
           </div>
         </div>
@@ -1435,7 +1422,7 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
       class="bg-gray-900 text-gray-400 border-t border-gray-800 font-sans"
     >
       <div class="container mx-auto px-6 py-16 max-w-7xl">
-        <div class="footer-columns grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
           <div class="space-y-6">
             <div>
               <h3 class="text-2xl font-black text-white tracking-tight">
@@ -1565,8 +1552,9 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
                     ></path>
                   </svg>
                 </div>
-                <span class="footer-phone-text text-gray-400 font-medium pt-1">(82) 98868-6723</span>
-                <a class="footer-phone-link mobile-copy" href="tel:+5582988686723">(82) 98868-6723</a>
+                <span class="text-gray-400 font-medium pt-1"
+                  >(82) 98868-6723</span
+                >
               </li>
               <li class="flex items-center gap-3 group">
                 <div
