@@ -1342,6 +1342,10 @@ body {
 }
 
 @media (max-width: 639px) {
+  #inicio > img {
+    filter: blur(4px);
+    scale: 1.05;
+  }
   #inicio { height: auto; min-height: 0; max-height: none; }
   #inicio nav .container { padding-inline: .5rem; }
   #mobile-menu-button { min-width: 44px; min-height: 44px; }
