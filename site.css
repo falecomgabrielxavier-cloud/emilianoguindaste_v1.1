@@ -1343,8 +1343,9 @@ body {
 
 .hero-summary-mobile { display: none; }
 @media (max-width: 639px) {
-  #inicio { background: #111827; }
-  #inicio > img { position: static; order: 1; height: clamp(8rem, 36vw, 11rem); object-position: center 55%; }
+  #inicio { --cover-height: clamp(10rem, 48vw, 14rem); background: #111827; }
+  #inicio > img { height: var(--cover-height); object-position: center 55%; }
+  #inicio nav { min-height: var(--cover-height); background: linear-gradient(to bottom, rgb(0 0 0 / 78%), transparent 68%); }
   #inicio > div.absolute, .hero-copy > .w-16, .hero-summary-full, #servicos h2 + p, #servicos h2 + p + h3, .hero-cta-visible .whatsapp-pulse { display: none; }
   .hero-summary-mobile { display: inline; }
   #servicos { padding-top: 2rem; }
