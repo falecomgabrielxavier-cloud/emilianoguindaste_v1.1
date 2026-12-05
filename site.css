@@ -1343,20 +1343,117 @@ body {
 
 .hero-summary-mobile { display: none; }
 @media (max-width: 639px) {
-  #inicio { --cover-height: clamp(10rem, 48vw, 14rem); background: #111827; }
-  #inicio > img { height: var(--cover-height); object-position: center 55%; }
-  #inicio nav { min-height: var(--cover-height); background: linear-gradient(to bottom, rgb(0 0 0 / 78%), transparent 68%); }
-  #inicio > div.absolute, .hero-copy > .w-16, .hero-summary-full, #servicos h2 + p, #servicos h2 + p + h3, .hero-cta-visible .whatsapp-pulse { display: none; }
-  .hero-summary-mobile { display: inline; }
-  #servicos { padding-top: 2rem; }
-  #inicio { height: auto; min-height: 0; max-height: none; }
-  #inicio nav .container { padding-inline: .5rem; }
+  #inicio {
+    --cover-inset: 1.25rem;
+    --cover-height: clamp(9.25rem, 45vw, 15rem);
+    height: auto;
+    min-height: 0;
+    max-height: none;
+    color: #111827;
+    background: #fff;
+    box-shadow: none;
+    border-bottom: 1px solid #e5e7eb;
+  }
+  #inicio > img {
+    inset: var(--cover-inset) auto auto var(--cover-inset);
+    width: calc(100% - 2 * var(--cover-inset));
+    height: var(--cover-height);
+    object-position: center 51%;
+    transform: none;
+    border-radius: 12px;
+  }
+  #inicio nav {
+    position: relative;
+    z-index: 1;
+    width: auto;
+    min-height: var(--cover-height);
+    margin: var(--cover-inset) var(--cover-inset) 0;
+    padding: .625rem .75rem;
+    color: #fff;
+    background: linear-gradient(to bottom, rgb(0 0 0 / 85%), rgb(0 0 0 / 50%) 32%, transparent 70%);
+    border-radius: 12px;
+  }
+  #inicio nav .container { padding-inline: 0; }
+  #inicio nav a[href="#inicio"] { font-size: 1.0625rem; }
   #mobile-menu-button { min-width: 44px; min-height: 44px; }
-  .hero-copy { padding-block: 1.25rem 1.75rem; }
-  .hero-copy h1 { font-size: clamp(2rem, 8vw, 2.5rem); }
-  .hero-actions { width: 100%; margin-top: 1.5rem; gap: .5rem; }
-  .hero-actions a { width: 100%; min-height: 44px; }
+  #mobile-menu {
+    position: absolute;
+    inset: 3.5rem 0 auto;
+    margin-top: 0;
+  }
+  #inicio > div.absolute,
+  .hero-copy > .w-16,
+  .hero-summary-full,
+  #servicos h2 + p,
+  #servicos h2 + p + h3,
+  .service-list-fade,
+  .service-list-hint,
+  .hero-cta-visible .whatsapp-pulse { display: none; }
+  .hero-summary-mobile { display: inline; }
+  .hero-copy { padding: 1.125rem var(--cover-inset) 1.5rem; }
+  .hero-copy h1 {
+    font-size: clamp(1.625rem, 7vw, 2.25rem);
+    line-height: 1.16;
+    text-wrap: balance;
+    filter: none;
+  }
+  .hero-copy h1 br { display: none; }
+  .hero-copy > p {
+    margin-top: .625rem;
+    color: #4b5563;
+    font-size: 1rem;
+    filter: none;
+  }
+  .hero-actions { width: 100%; margin-top: 1.125rem; }
+  .hero-actions a { width: 100%; min-height: 44px; box-shadow: none; }
   .hero-actions a[href="#servicos"] { display: none; }
+  #servicos { padding-top: 1.5rem; }
+  #servicos > .container { padding-inline: 1.25rem; }
+  #servicos h2 {
+    margin-bottom: .5rem;
+    text-align: left;
+    font-size: 1.5rem;
+  }
+  .service-list {
+    display: block;
+    overflow: visible;
+    padding-bottom: 0;
+    margin-bottom: 1.75rem;
+  }
+  .service-list > div { width: auto; }
+  .service-list > div + div { border-top: 1px solid #e5e7eb; }
+  .service-list > div > div {
+    display: grid;
+    grid-template-columns: 2.25rem minmax(0, 1fr);
+    gap: .25rem .75rem;
+    align-items: start;
+    padding: .875rem 0;
+    border: 0;
+    background: transparent;
+    box-shadow: none;
+    text-align: left;
+  }
+  .service-list h4 {
+    margin: 0;
+    font-size: 1rem;
+    line-height: 1.35;
+  }
+  .service-list p {
+    grid-column: 2;
+    font-size: .9375rem;
+    line-height: 1.45;
+  }
+  .service-list h4 + p { margin: 0; }
+  .service-list > div > div > div {
+    grid-row: span 2;
+    min-height: 2.25rem;
+    display: grid;
+    place-items: center;
+    padding: 0;
+    margin: 0;
+    border-radius: .5rem;
+  }
+  .service-list svg { width: 1.125rem; height: 1.125rem; }
   #galeria h2, #galeria h2 + p { margin-bottom: 1.25rem; }
   #galeria .overflow-x-auto { gap: .75rem; }
   #galeria .pointer-events-none { width: 1.5rem; }
