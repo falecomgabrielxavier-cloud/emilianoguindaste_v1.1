@@ -1341,19 +1341,21 @@ body {
   }
 }
 
+.hero-summary-mobile { display: none; }
 @media (max-width: 639px) {
-  #inicio > img {
-    filter: blur(4px);
-    scale: 1.05;
-  }
+  #inicio { background: #111827; }
+  #inicio > img { position: static; order: 1; height: clamp(8rem, 36vw, 11rem); object-position: center 55%; }
+  #inicio > div.absolute, .hero-copy > .w-16, .hero-summary-full, #servicos h2 + p, #servicos h2 + p + h3, .hero-cta-visible .whatsapp-pulse { display: none; }
+  .hero-summary-mobile { display: inline; }
+  #servicos { padding-top: 2rem; }
   #inicio { height: auto; min-height: 0; max-height: none; }
   #inicio nav .container { padding-inline: .5rem; }
   #mobile-menu-button { min-width: 44px; min-height: 44px; }
-  .hero-copy { padding-block: clamp(2rem, 6vh, 3.5rem) 2.5rem; }
+  .hero-copy { padding-block: 1.25rem 1.75rem; }
   .hero-copy h1 { font-size: clamp(2rem, 8vw, 2.5rem); }
   .hero-actions { width: 100%; margin-top: 1.5rem; gap: .5rem; }
   .hero-actions a { width: 100%; min-height: 44px; }
-  .hero-actions a[href="#servicos"] { border: none; box-shadow: none; text-decoration: underline; text-underline-offset: .25em; }
+  .hero-actions a[href="#servicos"] { display: none; }
   #galeria h2, #galeria h2 + p { margin-bottom: 1.25rem; }
   #galeria .overflow-x-auto { gap: .75rem; }
   #galeria .pointer-events-none { width: 1.5rem; }

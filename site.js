@@ -87,3 +87,12 @@ viewer.addEventListener("keydown", (event) => {
   }
 });
 document.querySelector("#ano").textContent = new Date().getFullYear();
+
+// O atalho flutuante aparece depois que o orçamento da capa sai da tela.
+const heroQuote = document.querySelector(".hero-actions a");
+if ("IntersectionObserver" in window) {
+  const quoteObserver = new IntersectionObserver(([entry]) => {
+    document.body.classList.toggle("hero-cta-visible", entry.isIntersecting);
+  });
+  quoteObserver.observe(heroQuote);
+}
