@@ -1358,12 +1358,19 @@ body {
     position: relative;
     z-index: 1;
     padding: .375rem var(--cover-inset);
-    border-bottom: 1px solid #e5e7eb;
+    color: #fff;
+    background: #111827;
   }
   #inicio nav .container { padding-inline: 0; }
-  #inicio nav a[href="#inicio"] { font-size: 1.0625rem; color: #111827; }
-  #mobile-menu-button { min-width: 44px; min-height: 44px; }
-  #mobile-menu-button:hover, #mobile-menu-button:focus { background: #f3f4f6; }
+  #inicio nav a[href="#inicio"] { font-size: 1.0625rem; color: #facc15; }
+  #mobile-menu-button {
+    min-width: 44px;
+    min-height: 44px;
+    border: 1px solid #4b5563;
+    border-radius: .5rem;
+  }
+  #mobile-menu-button:hover, #mobile-menu-button:focus { background: #1f2937; }
+  #mobile-menu-button:focus-visible { outline: 2px solid #facc15; outline-offset: 2px; }
   #mobile-menu {
     position: absolute;
     inset: calc(100% + .375rem) var(--cover-inset) auto;
