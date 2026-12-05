@@ -15,6 +15,8 @@
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","@id":"https://www.emilianoguindaste.com.br/#empresa","name":"Emiliano Guindaste","url":"https://www.emilianoguindaste.com.br/","image":"https://www.emilianoguindaste.com.br/images/fundo-guindaste.jpg","telephone":"+55 82 98868-6723","description":"Locação de guindaste Madal de 25 toneladas com operador em Maceió, Rio Largo e região. Içamento de cargas, obras e montagens industriais. Solicite orçamento.","areaServed":[{"@type":"City","name":"Maceió"},{"@type":"City","name":"Rio Largo"}],"sameAs":["https://www.instagram.com/emilianoguindaste/"],"openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"08:00","closes":"18:00"},"hasOfferCatalog":{"@type":"OfferCatalog","name":"Serviços de guindaste","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Içamento e movimentação de cargas"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Guindaste para construção civil"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Guindaste para montagem industrial"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Guindaste de 25 toneladas"}}]}}</script>
     <link rel="icon" type="image/png" href="images/servico-01.jpg">
 
+    <link rel="preload" as="image" href="images/fundo-guindaste.jpg" fetchpriority="high">
+
     <!-- Script do Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
 
@@ -709,24 +711,13 @@
 
             return (
                 <header id="inicio" className="relative text-white flex flex-col shadow-lg h-[85vh] min-h-[600px] max-h-[850px] overflow-hidden">
-                    {/* Video Background for Desktop */}
-                    <video
-                        autoPlay
-                        loop
-                        muted
-                        playsInline
-                        className="absolute top-0 left-0 w-full h-full object-cover z-0 hidden md:block transform -scale-x-100"
-                        poster="images/fundo-guindaste.jpg"
-                    >
-
-                        Your browser does not support the video tag.
-                    </video>
-
-                    {/* Image Background for Mobile */}
-                    <div
-                        className="absolute top-0 left-0 w-full h-full bg-cover bg-center z-0 md:hidden transform -scale-x-100"
-                        style={{ backgroundImage: "url('images/fundo-guindaste.jpg')" }}
-                    ></div>
+                    {/* Imagem de fundo decorativa da capa */}
+                    <img
+                        src="images/fundo-guindaste.jpg"
+                        alt=""
+                        fetchpriority="high"
+                        className="absolute top-0 left-0 w-full h-full object-cover z-0 transform -scale-x-100"
+                    />
 
                     {/* Overlay */}
                     <div className="absolute top-0 left-0 w-full h-full bg-gradient-to-r from-black/90 via-black/70 to-black/40 z-10"></div>
